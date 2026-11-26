@@ -1,0 +1,20 @@
+pipeline {
+    agent any
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+        stage('Install') {
+            steps {
+                sh 'python -m pip install -r prototype/requirements.txt'
+            }
+        }
+        stage('Test') {
+            steps {
+                sh 'pytest -v prototype/test_validation.py'
+            }
+        }
+    }
+}

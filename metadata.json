@@ -1,0 +1,6 @@
+{
+  "name": "Case 55 — Clinical Trial Data Capture",
+  "description": "Interactive clinical trial visit validation workbench, immutable audit trail, and V-Model software engineering portal for Case 55 (Synthetic Data Only).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
